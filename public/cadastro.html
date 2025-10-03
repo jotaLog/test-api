@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="styleCadastro.css">
+</head>
+<body>
+  <form>
+    <aside class="side-panel">
+      <h2 class="wellcomeTxt">Welcome Back!</h2>
+      <div class="txtConnection">
+        <p>To keep connected with us</p>
+        <p>please login with your personal info.</p>
+      </div>
+      <a href="login.html" class="buttonForSignIn">Sign In</a>
+    </aside>
+
+    <main>
+      <div class="signUp">
+        <h2>Create Account</h2>
+        <div class="icons">
+          <a href="https://www.facebook.com/"><img src="./img/ilustracao-vetorial-do-icone-de-midia-social-do-facebook_534308-21672.jpg" alt="facebook"></a>
+          <a href="https://br.linkedin.com/"><img src="./img/linkedin-logo-linkedin-symbol-linkedin-icon-free-free-vector.jpg" alt="linkedin"></a>
+          <a href="https://workspace.google.com/intl/pt-BR/gmail/"><img src="./img/gmail-logo-on-transparent-white-background-free-vector.jpg" alt="gmail"></a>
+        </div>
+
+        <p class="msgLoginOrientantion">or use your email for registration.</p>
+
+        <input type="text" id="nome" placeholder="Nome" required><br>
+        <input type="email" id="email" placeholder="Email" required><br>
+        <input type="password" id="senha" placeholder="Senha" required><br>
+
+        <button type="button" onclick="cadastrar()">Cadastrar</button>
+      </div>
+    </main>
+  </form>
+
+  <script src="cadastro.js"></script>
+</body>
+</html>
